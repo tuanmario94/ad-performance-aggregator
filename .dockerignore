@@ -1,0 +1,11 @@
+.git/
+target/
+results/
+benchmarks/
+scripts/
+.idea/
+.vscode/
+*.iml
+.DS_Store
+*.zip
+ad_data.csv

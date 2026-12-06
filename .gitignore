@@ -1,0 +1,10 @@
+target/
+
+ad_data.csv
+*.zip
+
+.idea/
+*.iml
+.vscode/
+.DS_Store
+.env
